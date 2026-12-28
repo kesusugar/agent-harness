@@ -30,8 +30,8 @@ This harness fixes that with structure:
 - [templates/brief-maker.md](templates/brief-maker.md) — brief for a maker
 - [templates/brief-judge.md](templates/brief-judge.md) — brief for a judge
 - [examples/example-face-part.md](examples/example-face-part.md) — one real
-  part run under this harness: the rounds, the verdicts, the measured numbers
-  (no videos, photographs or models — those stay with their project)
+  part run under this harness: the rounds and the verdicts (no videos,
+  photographs, models or measurements — those stay with their project)
 
 ## Origin
 

@@ -31,28 +31,12 @@ Two lessons the harness exists for showed up here:
 
 ## Measured numbers (kept beside the pictures, per rule 7)
 
-GNM fit, 15 pictures, 1080 × 1440:
-
-| | focal px | largest identity value | result |
-|---|---|---|---|
-| model's own estimate | 1,449–1,453 | 10.4 | wrong head |
-| solved focal | 5,850 | 4.2 | usable |
-| solved focal, prior 0.02 | 5,850 | 2.6 | used |
-
-Raw GNM against the video (px of 1080): jaw mean 5.4; profile mean 4.1; eye
-corners 9–18 px short on each side. After the mesh was moved onto the
-photograph's lines: jaw 2.0, profile 2.5, corners mostly 1.
-
-Finished budget for the whole character (the part's ceiling, from the skill):
-
-| part | near, triangles | far, triangles |
-|---|---|---|
-| face | 12,600 | 1,340 |
-| eyes, lashes, mouth inside | 3,000 | 80–240 |
-| hair | 14,000–15,500 | 2,000–2,300 |
-| clothes and shoes | 11,000–11,600 | 2,900–3,000 |
-| arms, hands, neck | 6,000 | 900 |
-| **total** | **about 48,000–55,000** | **about 7,000–8,700** |
+Every round was measured against the videos: pixel offsets of the jaw,
+profile and eye corners before and after the mesh was moved onto the
+photograph's lines, and a per-part triangle budget for the finished
+character. The measurements themselves stay with the project that produced
+them; what transfers is the habit — numbers beside the pictures, every round,
+and numbers only ever used to reject.
 
 ## RESUME.md at the end of the part (shape)
 
@@ -64,6 +48,6 @@ NEXT: hair part
 TRIED AND DROPPED: painting features -> refused 4 times; focal by the model -> flat head
 ```
 
-No videos, photographs or models are included in this repo. Numbers and the
-round log are enough to see the harness working; the artefacts stay with the
-project that made them.
+No videos, photographs, models or measurements are included in this repo.
+The round log is enough to see the harness working; the artefacts stay with
+the project that made them.
